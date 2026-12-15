@@ -14,8 +14,9 @@
 .foodlist {
     list-style-type: none;
     padding: 0;
-    margin: 0;
+    margin: 10px auto;
     align-items: center;
+
 }
 
 .food-item {
@@ -39,3 +40,10 @@
     flex-wrap: wrap;
 }
 
+.eggs-image, .beans-image, .chapati-image, .sandwich-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
