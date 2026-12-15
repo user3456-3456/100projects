@@ -1,7 +1,41 @@
+.h1 {
+    text-align: center;
+    color: #4CAF50;
+    font-family: Arial, sans-serif;
+}
+
+#description {
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
 .foodlist {
     list-style-type: none;
     padding: 0;
     margin: 0;
     align-items: center;
+}
+
+.food-item {
+    margin-bottom: 20px;
+    border: 1px solid #8ff497;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #f4fff5;
+}
+
+.food-title {
+    font-size: 24px;
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.food-description {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
 }
 
