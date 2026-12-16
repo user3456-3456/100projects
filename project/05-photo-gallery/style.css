@@ -5,16 +5,25 @@
 }
 
 .navbar{
+    display: flex;
     background-color: #d6d1b7;
     background-size: cover;
     background-position: center;
-    display: flex;
     flex-direction: row;
-    border-bottom: 1px solid #000000;
-    border-top: 1px solid #000000;
+    border: 1px solid #000000;
     border-radius: 10px;
-    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
     
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000;
+    text-decoration: none;
+    padding: 10px;
 }
 
 .navbar a{
@@ -41,6 +50,11 @@
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    margin: 10px;
+    gap: 20px;
+    
 }
 
 
