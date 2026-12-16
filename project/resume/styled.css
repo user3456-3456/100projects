@@ -5,6 +5,13 @@
     }
 }
 
+.title{
+    margin-left: 20px;
+    font-size: clamp(1.5rem, 2vw, 2rem);
+    font-weight: italic;
+    font-family: 'Courier New', Courier, monospace;
+}
+
 .name {
     font-size: clamp(2rem, 4vw, 3rem);
     margin: 0;
