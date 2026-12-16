@@ -1,3 +1,21 @@
+* {
+  box-sizing: border-box; /* Keeps padding inside the 100% width */
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.main-content {
+  max-width: 1000px; /* Limits how wide the text stretches */
+  width: 90%;        /* Leaves a clean 5% gap on each side on smaller screens */
+  margin: 2rem auto; /* Centers the block horizontally */
+}
+
+
+
 .contact-button {
     background-color: #007bff;
     color: white;
@@ -47,4 +65,25 @@
     border-radius: 10px;
     min-height: 50vh; /* Makes it at least half the screen height */
     width: 100%; /* Stretches to fill its container width */
+}
+
+
+header, nav {
+  width: 100%;
+  padding: 1rem 5%; /* Keeps links away from the screen edges */
+}
+
+
+.hero-title {
+    font-size: clamp(2rem, 5vw, 3rem); /* Responsive font size */
+    margin-bottom: 1rem;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: underline; /* Adds an underline to the text */
+}
+
+.hero-description {
+    font-size: clamp(1rem, 3vw, 1.25rem); /* Responsive font size */
+    margin-bottom: 2rem;
+    color: #ffffff;
 }
