@@ -1,8 +1,40 @@
-.header-main {
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px;
-  background-color: #f8f9fa;
-  
+/* stacks vertically on small screens */
+@media (max-width: 600px) {
+  .profile {
+    flex-direction: column;
+  }
 }
 
+
+.header-main {
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+
+}
+
+.profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  text-align: left;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.profile-picture {
+  max-width: 300px;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: 10%;
+}
+
+.description {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: clamp(0.95rem, 1.5vw, 1.15rem);
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
