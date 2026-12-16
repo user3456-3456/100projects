@@ -1,15 +1,15 @@
 /* stacks vertically on small screens */
 @media (max-width: 600px) {
-  .profile {
-    flex-direction: column;
-  }
+    .profile {
+        flex-direction: column;
+    }
 }
 
 .name {
-  font-size: clamp(2rem, 4vw, 3rem);
-  margin: 0;
-  color: #333;
-  text-align: center;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin: 0;
+    color: #333;
+    text-align: center;
 }
 
 .header-main {
@@ -21,50 +21,105 @@
 }
 
 .profile {
-  display: flex;
-  align-items: flex-start;
-  gap: 20px;
-  text-align: left;
-  max-width: 100%;
-  box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    text-align: left;
+    max-width: 100%;
+    box-sizing: border-box;
 }
 
 .profile-picture {
-  max-width: 300px;
-  height: auto;
-  flex-shrink: 0;
-  border-radius: 10%;
+    max-width: 300px;
+    height: auto;
+    flex-shrink: 0;
+    border-radius: 10%;
 }
 
 .description {
-  flex: 1;
-  min-width: 0;
-  margin: 0;
-  font-size: clamp(1.15rem, 2vw, 1.6rem);
-  line-height: 1.65;
-  overflow-wrap: break-word;
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    font-size: clamp(1.15rem, 2vw, 1.6rem);
+    line-height: 1.65;
+    overflow-wrap: break-word;
 }
 
 .section-title {
-  font-size: clamp(1.5rem, 2vw, 2rem);
-  margin-bottom: 10px;
-  color: #333;
-  text-transform: uppercase;
-  text-align: center;
+    font-size: clamp(1.5rem, 2vw, 2rem);
+    margin-bottom: 10px;
+    color: #333;
+    text-transform: uppercase;
+    text-align: center;
+    text-decoration: underline;
 }
 
 .project-card {
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-top: 4px solid #a7b4c7;
-  border-radius: 10px;
-  padding: 20px;
-  box-sizing: border-box;
-  margin-bottom: 20px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
 }
 
-.projects{
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+.projects {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    margin-top: 20px;
+}
+
+#peace {
+    color: #a7b4c7;
+    font-weight: bold;
+    text-align: center;
+}
+
+.doc-otter {
+    border-top-color: #0ea5e9;
+    background-color: #f0f9ff;
+}
+
+.dead-keys {
+    border-top-color: #f59e0b;
+    background-color: #fffbeb
+}
+
+.tools404 {
+    border-top-color: #10b981;
+    background-color: #ecfdf5;
+}
+
+footer {
+  width: 100%;
+  overflow: hidden;
+  padding-bottom: 0;
+}
+
+#peace {
+  color: #e2e6ec;
+  font-weight: 900;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 26vw;
+  line-height: 0.78;
+  letter-spacing: -0.03em;
+  margin: 20px 0 0 0;
+  user-select: none;
 }
