@@ -87,3 +87,30 @@ header, nav {
     margin-bottom: 2rem;
     color: #ffffff;
 }
+
+.features-title {
+    font-size: clamp(1.5rem, 4vw, 2rem); /* Responsive font size */
+    margin-bottom: 1rem;
+    color: #333333;
+    text-decoration: underline; /* Adds an underline to the text */
+    text-align: center; /* Centers the title */
+
+}
+
+.feature-item {
+    font-size: clamp(1rem, 2.5vw, 1.25rem); /* Responsive font size */
+    margin-bottom: 0.5rem;
+    color: #333333;
+    text-align: center; /* Centers the feature items */
+    background-color: #f8f9fa; /* Light background for better readability */
+    padding: 0.5rem; /* Adds some padding around the text */
+    border-radius: 5px; /* Rounds the corners of the background */
+
+}
+
+.contact-info {
+    font-size: clamp(1rem, 2.5vw, 1.25rem); /* Responsive font size */
+    margin-top: 1rem;
+    color: #333333;
+    text-align: center; /* Centers the contact info */
+}
