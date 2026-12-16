@@ -45,4 +45,6 @@
     padding: 2rem;
     background-color: #f8f9fa;
     border-radius: 10px;
+    min-height: 50vh; /* Makes it at least half the screen height */
+    width: 100%; /* Stretches to fill its container width */
 }
