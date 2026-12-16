@@ -38,3 +38,11 @@
   line-height: 1.5;
   overflow-wrap: break-word;
 }
+
+.section-title {
+  font-size: clamp(1.5rem, 2vw, 2rem);
+  margin-bottom: 10px;
+  color: #333;
+  text-transform: uppercase;
+  text-align: center;
+}
