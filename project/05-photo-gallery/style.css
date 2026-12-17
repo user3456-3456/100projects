@@ -4,6 +4,12 @@
     background-position: center;
 }
 
+body {
+  background-color: #1E3A2F;
+  color: #f4f7f5;
+  margin: 0;
+}
+
 .navbar{
     display: flex;
     background-color: #d6d1b7;
@@ -21,26 +27,26 @@
 .logo{
     font-size: 24px;
     font-weight: bold;
-    color: #000000;
+    color: #1F211D;
     text-decoration: none;
     padding: 10px;
 }
 
 .navbar a{
-    color: #000000;
+    color: #1F211D;
     text-decoration: none;
     padding: 10px;
 }
 
 .navbar a:hover{
-    color: #ffffff;
-    background-color: #000000;
+    color: #B85D43;
+    background-color: #FAF9F5;
     border-radius: 5px;
 }
 
 .navbar a.active{
     color: #ffffff;
-    background-color: #000000;
+    background-color: #2C3E50;
     border-radius: 5px;
 }
 
@@ -99,4 +105,22 @@
     margin-top: 20px;
     font-size: 24px;
     font-weight: bold;
+}
+
+.view-photos{
+    display: block;
+    background-color: #d6d1b7;
+    color: #1F211D  ;
+    border: none;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+    border: 1px solid #000000;
+}
+
+.h1{
+    color: #FAF9F5;
 }
